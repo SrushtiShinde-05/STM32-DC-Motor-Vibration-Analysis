@@ -104,4 +104,16 @@ See `Results/dashboard_screenshot.webp` for an example dashboard view.
 
 ## Author
 
-Add your name, college, project team details and project duration here before publishing.
+Srushti Shinde, Vishwakarma institute of technology pune, 
+## Project Team
+
+This project was developed collaboratively by a team of three Electronics and Telecommunication Engineering students.
+
+1. **Srushti Shinde** – Team Member
+2. **Sharavnmi Shalrushi** – Team Member
+3. **Shruti Mahale** – Team Member
+
+**Project Type:** Academic Group Project
+
+**Project Duration:**&#x53;eptember 2026 – December 2026
+
